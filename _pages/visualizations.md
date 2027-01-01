@@ -25,6 +25,16 @@ This numerical-relativity animation shows head-on collisions between a boson sta
 
 <video src="{{ base_path }}/files/2604-15240.mp4" controls autoplay loop muted style="width:100%; height:auto;"></video>
 
+## Numerical simulations of primordial black hole formation via delayed first-order phase transitions
+
+This spherically symmetric simulation follows the formation of a type B primordial black hole as a false-vacuum domain collapses. The interior inflates into a baby universe connected to the exterior by a wormhole. The left panel illustrates the evolving geometry using $$\operatorname{asinh}(R/a)$$ as the display radius. The colors show the normalized scalar field $$\phi/\phi_{\rm T}$$. At $$t = 162.125$$, a bifurcating trapping horizon forms at the wormhole throat (green), where both null expansions vanish. As its two branches move apart, the red ring traces $$\Theta^+ = 0$$ and the purple ring traces $$\Theta^- = 0$$. The right panels show radial profiles of the scalar field, the total energy density relative to the background, and the null expansions.
+
+<video src="{{ base_path }}/files/2601-21878-geometry.mp4" controls autoplay loop muted style="width:100%; height:auto;"></video>
+
+These simulations show how the outcome of collapse depends on the false-vacuum energy density. A type B black hole forms with a baby universe in its interior (left), while direct collapse of the bubble wall produces a type A black hole (center). At the lowest energy density, the domain disperses without forming a black hole (right). The colors show $$\phi/\phi_{\rm T} - 1$$, and the green circles mark the apparent horizons of the black holes. The lower panels show the comoving areal radius $$R/a$$ and the null expansions $$\Theta^\pm$$. The center column holds the last available type A snapshot at $$t = 161.5$$ as the other two simulations continue. Read the corresponding [paper]({{ base_path }}/publication/2601-21878) ([arXiv:2601.21878](https://arxiv.org/abs/2601.21878)).
+
+<video src="{{ base_path }}/files/2601-21878-comparison.mp4" controls autoplay loop muted style="width:100%; height:auto;"></video>
+
 ## Spontaneous deformation of an AdS spherical black hole
 
 This fully nonlinear simulation follows an unstable spherical black hole in asymptotically anti-de Sitter spacetime. A small axisymmetric perturbation triggers an instability that spontaneously breaks spherical symmetry, producing a deformed, axisymmetric black hole while the external scalar source remains isotropic. The left panel visualizes the evolving apparent horizon, colored by its entropy density relative to the initial state; the right panel compares its meridional profile with the initial spherical configuration. Read the corresponding [paper]({{ base_path }}/publication/2307-14156) ([arXiv:2307.14156](https://arxiv.org/abs/2307.14156)).
